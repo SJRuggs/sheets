@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59a6c6026d894e047a268fd1c27f9117, type: 3}
+  m_Name: Necromancer
+  m_EditorClassIdentifier: Assembly-CSharp::Necromancer
+  mod:
+    hitPoints: 0
+    inventoryPoints: 0
+    mindPoints: 0
+  names:
+  - Necromancer
+  - Grave Queen
+  - Reanimator
+  - Vampire
+  oneLiner: Waste not, want not.
+  description: The arts of soul manipulation have seen a wide variety of uses, but
+    few will strike an instinctual fear in the hearts of people as Necromancy can.
+    Necromancers reap spiritual energy moments before death, when it is at its brightest;
+    this precious power can then be used to fuel their control over the balance of
+    life and death, or even to inhabit a corpse so that it moves again. And yet,
+    as if to mock their dark efforts, true resurrection of a lost one remains a mirage...
+  questions:
+  - Who taught you in the ways of necromancy? Are they living or (un)dead?
+  - Your powers act against the natural soul cycle. How do you feel about this?
+  - Are you cold and grim, or decadent and sardonic?
+  - Who have you lost? Who would you resurrect, given the power to do so?
+  freeBenefits:
+    name: Necromancer Free Benefits
+    maxSkillLevel: 1
+    description: Permanently increase your maximum Hit Points or Mind Points by 5
+      (your choice).
+    mod:
+      hitPoints: 0
+      inventoryPoints: 0
+      mindPoints: 0
